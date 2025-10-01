@@ -1,0 +1,266 @@
+# Docker Compose file for GMC Radiation Data Analysis Stack
+# This stack includes PostgreSQL, Metabase, Grafana, Jupyter Lab, InfluxDB, Redis, Apache Superset, Node-RED, Prometheus, pgAdmin, MinIO, and Nginx.
+services:
+  # PostgreSQL Database
+  postgres:
+    image: postgres:16
+    container_name: gmc-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: gmc_radiation
+      POSTGRES_USER: gmc_user
+      POSTGRES_PASSWORD: gmc_secure_password_2025
+      POSTGRES_INITDB_ARGS: "--encoding=UTF-8 --lc-collate=C --lc-ctype=C"
+    volumes:
+      - ./data/postgres:/var/lib/postgresql/data
+      - ./sql/init:/docker-entrypoint-initdb.d
+      - ./output:/data/csv:ro  # Mount processed CSV files as read-only
+    ports:
+      - "5432:5432"
+    networks:
+      - gmc-network
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U gmc_user -d gmc_radiation"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # Metabase Business Intelligence
+  metabase:
+    image: metabase/metabase:latest
+    container_name: gmc-metabase
+    restart: unless-stopped
+    environment:
+      MB_DB_TYPE: postgres
+      MB_DB_DBNAME: metabase
+      MB_DB_PORT: 5432
+      MB_DB_USER: gmc_user
+      MB_DB_PASS: gmc_secure_password_2025
+      MB_DB_HOST: postgres
+      MB_ENCRYPTION_SECRET_KEY: gmc-metabase-secret-key-for-radiation-analysis-2025
+      JAVA_OPTS: "-Xmx1g"
+    ports:
+      - "3000:3000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - gmc-network
+    volumes:
+      - ./data/metabase:/metabase-data
+
+  # Grafana for Real-time Dashboards
+  grafana:
+    image: grafana/grafana:latest
+    container_name: gmc-grafana
+    restart: unless-stopped
+    environment:
+      GF_SECURITY_ADMIN_PASSWORD: admin_gmc_2025
+      GF_USERS_ALLOW_SIGN_UP: "false"
+      GF_INSTALL_PLUGINS: grafana-clock-panel,grafana-simple-json-datasource,grafana-worldmap-panel
+    ports:
+      - "3001:3000"
+    volumes:
+      - ./data/grafana:/var/lib/grafana
+      - ./config/grafana/provisioning:/etc/grafana/provisioning
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - gmc-network
+
+  # Jupyter Lab for Data Science Analysis
+  jupyter:
+    image: jupyter/scipy-notebook:latest
+    container_name: gmc-jupyter
+    restart: unless-stopped
+    environment:
+      JUPYTER_ENABLE_LAB: "yes"
+      JUPYTER_TOKEN: gmc_jupyter_token_2025
+    ports:
+      - "8888:8888"
+    volumes:
+      - ./notebooks:/home/jovyan/work
+      - ./output:/home/jovyan/work/data:ro
+      - ./scripts:/home/jovyan/work/scripts:ro
+    networks:
+      - gmc-network
+    command: start-notebook.sh --NotebookApp.token='gmc_jupyter_token_2025' --NotebookApp.password=''
+
+  # InfluxDB for Time Series Data (alternative to PostgreSQL for time series)
+  influxdb:
+    image: influxdb:2.7
+    container_name: gmc-influxdb
+    restart: unless-stopped
+    environment:
+      DOCKER_INFLUXDB_INIT_MODE: setup
+      DOCKER_INFLUXDB_INIT_USERNAME: gmc_admin
+      DOCKER_INFLUXDB_INIT_PASSWORD: gmc_influx_password_2025
+      DOCKER_INFLUXDB_INIT_ORG: gmc_radiation_monitoring
+      DOCKER_INFLUXDB_INIT_BUCKET: radiation_data
+      DOCKER_INFLUXDB_INIT_ADMIN_TOKEN: gmc-super-secret-admin-token-2025
+    ports:
+      - "8086:8086"
+    volumes:
+      - ./data/influxdb:/var/lib/influxdb2
+      - ./config/influxdb:/etc/influxdb2
+    networks:
+      - gmc-network
+
+  # Redis for Caching and Session Storage
+  redis:
+    image: redis:7-alpine
+    container_name: gmc-redis
+    restart: unless-stopped
+    command: redis-server --appendonly yes --requirepass gmc_redis_password_2025
+    ports:
+      - "6379:6379"
+    volumes:
+      - ./data/redis:/data
+    networks:
+      - gmc-network
+
+  # Apache Superset (Alternative BI Tool)
+  superset:
+    image: apache/superset:latest
+    container_name: gmc-superset
+    restart: unless-stopped
+    environment:
+      SUPERSET_SECRET_KEY: gmc-superset-secret-key-for-radiation-analysis
+      SUPERSET_CONFIG_PATH: /app/superset_config.py
+    ports:
+      - "8088:8088"
+    volumes:
+      - ./config/superset:/app/superset_config
+      - ./data/superset:/app/superset_home
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_started
+    networks:
+      - gmc-network
+    command: >
+      sh -c "
+        superset fab create-admin --username admin --firstname GMC --lastname Admin --email admin@gmc.local --password admin_superset_2025 &&
+        superset db upgrade &&
+        superset init &&
+        superset run -h 0.0.0.0 -p 8088
+      "
+
+  # Node-RED for IoT Data Processing and Automation
+  nodered:
+    image: nodered/node-red:latest
+    container_name: gmc-nodered
+    restart: unless-stopped
+    environment:
+      TZ: UTC
+    ports:
+      - "1880:1880"
+    volumes:
+      - ./data/nodered:/data
+      - ./output:/data/csv:ro
+    networks:
+      - gmc-network
+
+  # Prometheus for Metrics Collection
+  prometheus:
+    image: prom/prometheus:latest
+    container_name: gmc-prometheus
+    restart: unless-stopped
+    command:
+      - '--config.file=/etc/prometheus/prometheus.yml'
+      - '--storage.tsdb.path=/prometheus'
+      - '--web.console.libraries=/etc/prometheus/console_libraries'
+      - '--web.console.templates=/etc/prometheus/consoles'
+      - '--storage.tsdb.retention.time=200h'
+      - '--web.enable-lifecycle'
+    ports:
+      - "9090:9090"
+    volumes:
+      - ./config/prometheus:/etc/prometheus
+      - ./data/prometheus:/prometheus
+    networks:
+      - gmc-network
+
+  # pgAdmin for PostgreSQL Administration
+  pgadmin:
+    image: dpage/pgadmin4:latest
+    container_name: gmc-pgadmin
+    restart: unless-stopped
+    environment:
+      PGADMIN_DEFAULT_EMAIL: admin@gmc.local
+      PGADMIN_DEFAULT_PASSWORD: pgadmin_gmc_2025
+      PGADMIN_LISTEN_PORT: 80
+    ports:
+      - "5050:80"
+    volumes:
+      - ./data/pgadmin:/var/lib/pgadmin
+      - ./config/pgadmin/servers.json:/pgadmin4/servers.json
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - gmc-network
+
+  # MinIO for Object Storage (useful for large datasets and backups)
+  minio:
+    image: minio/minio:latest
+    container_name: gmc-minio
+    restart: unless-stopped
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: gmc_minio_admin
+      MINIO_ROOT_PASSWORD: gmc_minio_password_2025
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    volumes:
+      - ./data/minio:/data
+    networks:
+      - gmc-network
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:9000/minio/health/live"]
+      interval: 30s
+      timeout: 20s
+      retries: 3
+
+  # Nginx Reverse Proxy for unified access
+  nginx:
+    image: nginx:alpine
+    container_name: gmc-nginx
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./config/nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./config/nginx/conf.d:/etc/nginx/conf.d:ro
+      - ./ssl:/etc/nginx/ssl:ro
+    depends_on:
+      - metabase
+      - grafana
+      - jupyter
+      - superset
+      - nodered
+    networks:
+      - gmc-network
+
+networks:
+  gmc-network:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.20.0.0/16
+
+volumes:
+  postgres_data:
+  metabase_data:
+  grafana_data:
+  influxdb_data:
+  redis_data:
+  superset_data:
+  nodered_data:
+  prometheus_data:
+  pgadmin_data:
+  minio_data:

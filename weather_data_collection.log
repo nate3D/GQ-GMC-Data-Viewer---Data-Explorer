@@ -1,0 +1,428 @@
+2025-09-30 18:34:17,261 - ERROR - OPENWEATHER_API_KEY environment variable not set
+2025-09-30 18:34:35,303 - ERROR - OPENWEATHER_API_KEY environment variable not set
+2025-09-30 18:34:53,638 - INFO - Using location: 40.7128, -74.006
+2025-09-30 18:34:53,638 - INFO - Making API request to weather
+2025-09-30 18:34:53,838 - ERROR - API request failed: 401 Client Error: Unauthorized for url: https://api.openweathermap.org/data/2.5/weather?lat=40.7128&lon=-74.006&appid=aeac6dc5bf414e09e07776ee489b52ad&units=metric
+2025-09-30 18:34:53,839 - ERROR - Weather data collection failed
+2025-09-30 18:52:03,899 - INFO - Using default location (Memphis, TN area). Use --lat and --lon to specify location.
+2025-09-30 18:52:03,900 - INFO - Starting full weather data collection cycle (One Call API 3.0)
+2025-09-30 18:52:03,900 - INFO - Making One Call API 3.0 request
+2025-09-30 18:52:04,044 - ERROR - API request failed: 401 Client Error: Unauthorized for url: https://api.openweathermap.org/data/3.0/onecall?exclude=hourly%2Cdaily%2Cminutely&appid=fd3278c115e0ba99cb0d827bfd2298f4&units=metric&lat=35.154247700041154&lon=-89.74523033460497
+2025-09-30 18:52:04,044 - ERROR - Response status: 401
+2025-09-30 18:52:04,044 - ERROR - Response text: {"cod":401, "message": "Please note that using One Call 3.0 requires a separate subscription to the One Call by Call plan. Learn more here https://openweathermap.org/price. If you have a valid subscription to the One Call by Call plan, but still receive this error, then please see https://openweathermap.org/faq#error401 for more info."}
+2025-09-30 18:52:04,046 - ERROR - Weather data collection failed
+2025-09-30 18:52:56,431 - INFO - Using default location (Memphis, TN area). Use --lat and --lon to specify location.
+2025-09-30 18:52:56,432 - INFO - Starting full weather data collection cycle (One Call API 3.0)
+2025-09-30 18:52:56,432 - INFO - Making One Call API 3.0 request
+2025-09-30 18:52:56,579 - ERROR - API request failed: 401 Client Error: Unauthorized for url: https://api.openweathermap.org/data/3.0/onecall?exclude=hourly%2Cdaily%2Cminutely&appid=fd3278c115e0ba99cb0d827bfd2298f4&units=metric&lat=35.154247700041154&lon=-89.74523033460497
+2025-09-30 18:52:56,579 - ERROR - Response status: 401
+2025-09-30 18:52:56,580 - ERROR - Response text: {"cod":401, "message": "Please note that using One Call 3.0 requires a separate subscription to the One Call by Call plan. Learn more here https://openweathermap.org/price. If you have a valid subscription to the One Call by Call plan, but still receive this error, then please see https://openweathermap.org/faq#error401 for more info."}
+2025-09-30 18:52:56,581 - ERROR - Weather data collection failed
+2025-09-30 22:28:15,182 - INFO - Using default location (Memphis, TN area). Use --lat and --lon to specify location.
+2025-09-30 22:28:15,183 - INFO - Starting full weather data collection cycle (One Call API 3.0)
+2025-09-30 22:28:15,183 - INFO - Making One Call API 3.0 request
+2025-09-30 22:28:15,734 - INFO - Weather tables and indexes created successfully
+2025-09-30 22:28:15,745 - ERROR - Unexpected error: 'temp_min'
+2025-09-30 22:29:13,364 - INFO - Using default location (Memphis, TN area). Use --lat and --lon to specify location.
+2025-09-30 22:29:13,364 - INFO - Starting full weather data collection cycle (One Call API 3.0)
+2025-09-30 22:29:13,364 - INFO - Making One Call API 3.0 request
+2025-09-30 22:29:13,523 - INFO - Weather tables and indexes created successfully
+2025-09-30 22:29:13,537 - INFO - Weather data stored for 2025-10-01 03:28:14+00:00 (current)
+2025-09-30 22:29:13,538 - INFO - Weather data collection completed successfully
+2025-09-30 22:29:13,538 - INFO - Data stored in PostgreSQL database for correlation with radiation measurements
+2025-09-30 22:29:21,129 - INFO - Using default location (Memphis, TN area). Use --lat and --lon to specify location.
+2025-09-30 22:29:21,129 - INFO - Starting full weather data collection cycle (One Call API 3.0)
+2025-09-30 22:29:21,129 - INFO - Making One Call API 3.0 request
+2025-09-30 22:29:21,340 - INFO - Weather tables and indexes created successfully
+2025-09-30 22:29:21,349 - INFO - Weather data stored for 2025-10-01 03:29:20+00:00 (current)
+2025-09-30 22:29:21,351 - ERROR - Unexpected error: 'sunrise'
+2025-09-30 22:30:00,933 - INFO - Using default location (Memphis, TN area). Use --lat and --lon to specify location.
+2025-09-30 22:30:00,933 - INFO - Starting full weather data collection cycle (One Call API 3.0)
+2025-09-30 22:30:00,934 - INFO - Making One Call API 3.0 request
+2025-09-30 22:30:01,117 - INFO - Weather tables and indexes created successfully
+2025-09-30 22:30:01,127 - INFO - Weather data stored for 2025-10-01 03:29:20+00:00 (current)
+2025-09-30 22:30:01,130 - INFO - Weather data stored for 2025-10-01 03:00:00+00:00 (hourly)
+2025-09-30 22:30:01,134 - INFO - Weather data stored for 2025-10-01 04:00:00+00:00 (hourly)
+2025-09-30 22:30:01,136 - INFO - Weather data stored for 2025-10-01 05:00:00+00:00 (hourly)
+2025-09-30 22:30:01,140 - INFO - Weather data stored for 2025-10-01 06:00:00+00:00 (hourly)
+2025-09-30 22:30:01,142 - INFO - Weather data stored for 2025-10-01 07:00:00+00:00 (hourly)
+2025-09-30 22:30:01,145 - INFO - Weather data stored for 2025-10-01 08:00:00+00:00 (hourly)
+2025-09-30 22:30:01,147 - INFO - Weather data stored for 2025-10-01 09:00:00+00:00 (hourly)
+2025-09-30 22:30:01,150 - INFO - Weather data stored for 2025-10-01 10:00:00+00:00 (hourly)
+2025-09-30 22:30:01,153 - INFO - Weather data stored for 2025-10-01 11:00:00+00:00 (hourly)
+2025-09-30 22:30:01,156 - INFO - Weather data stored for 2025-10-01 12:00:00+00:00 (hourly)
+2025-09-30 22:30:01,158 - INFO - Weather data stored for 2025-10-01 13:00:00+00:00 (hourly)
+2025-09-30 22:30:01,161 - INFO - Weather data stored for 2025-10-01 14:00:00+00:00 (hourly)
+2025-09-30 22:30:01,164 - INFO - Weather data stored for 2025-10-01 15:00:00+00:00 (hourly)
+2025-09-30 22:30:01,167 - INFO - Weather data stored for 2025-10-01 16:00:00+00:00 (hourly)
+2025-09-30 22:30:01,169 - INFO - Weather data stored for 2025-10-01 17:00:00+00:00 (hourly)
+2025-09-30 22:30:01,172 - INFO - Weather data stored for 2025-10-01 18:00:00+00:00 (hourly)
+2025-09-30 22:30:01,174 - INFO - Weather data stored for 2025-10-01 19:00:00+00:00 (hourly)
+2025-09-30 22:30:01,177 - INFO - Weather data stored for 2025-10-01 20:00:00+00:00 (hourly)
+2025-09-30 22:30:01,179 - INFO - Weather data stored for 2025-10-01 21:00:00+00:00 (hourly)
+2025-09-30 22:30:01,182 - INFO - Weather data stored for 2025-10-01 22:00:00+00:00 (hourly)
+2025-09-30 22:30:01,184 - INFO - Weather data stored for 2025-10-01 23:00:00+00:00 (hourly)
+2025-09-30 22:30:01,187 - INFO - Weather data stored for 2025-10-02 00:00:00+00:00 (hourly)
+2025-09-30 22:30:01,190 - INFO - Weather data stored for 2025-10-02 01:00:00+00:00 (hourly)
+2025-09-30 22:30:01,192 - INFO - Weather data stored for 2025-10-02 02:00:00+00:00 (hourly)
+2025-09-30 22:30:01,195 - INFO - Weather data stored for 2025-10-02 03:00:00+00:00 (hourly)
+2025-09-30 22:30:01,200 - INFO - Weather data stored for 2025-10-02 04:00:00+00:00 (hourly)
+2025-09-30 22:30:01,203 - INFO - Weather data stored for 2025-10-02 05:00:00+00:00 (hourly)
+2025-09-30 22:30:01,206 - INFO - Weather data stored for 2025-10-02 06:00:00+00:00 (hourly)
+2025-09-30 22:30:01,207 - INFO - Weather data stored for 2025-10-02 07:00:00+00:00 (hourly)
+2025-09-30 22:30:01,210 - INFO - Weather data stored for 2025-10-02 08:00:00+00:00 (hourly)
+2025-09-30 22:30:01,214 - INFO - Weather data stored for 2025-10-02 09:00:00+00:00 (hourly)
+2025-09-30 22:30:01,219 - INFO - Weather data stored for 2025-10-02 10:00:00+00:00 (hourly)
+2025-09-30 22:30:01,222 - INFO - Weather data stored for 2025-10-02 11:00:00+00:00 (hourly)
+2025-09-30 22:30:01,224 - INFO - Weather data stored for 2025-10-02 12:00:00+00:00 (hourly)
+2025-09-30 22:30:01,227 - INFO - Weather data stored for 2025-10-02 13:00:00+00:00 (hourly)
+2025-09-30 22:30:01,230 - INFO - Weather data stored for 2025-10-02 14:00:00+00:00 (hourly)
+2025-09-30 22:30:01,232 - INFO - Weather data stored for 2025-10-02 15:00:00+00:00 (hourly)
+2025-09-30 22:30:01,235 - INFO - Weather data stored for 2025-10-02 16:00:00+00:00 (hourly)
+2025-09-30 22:30:01,237 - INFO - Weather data stored for 2025-10-02 17:00:00+00:00 (hourly)
+2025-09-30 22:30:01,240 - INFO - Weather data stored for 2025-10-02 18:00:00+00:00 (hourly)
+2025-09-30 22:30:01,243 - INFO - Weather data stored for 2025-10-02 19:00:00+00:00 (hourly)
+2025-09-30 22:30:01,245 - INFO - Weather data stored for 2025-10-02 20:00:00+00:00 (hourly)
+2025-09-30 22:30:01,247 - INFO - Weather data stored for 2025-10-02 21:00:00+00:00 (hourly)
+2025-09-30 22:30:01,250 - INFO - Weather data stored for 2025-10-02 22:00:00+00:00 (hourly)
+2025-09-30 22:30:01,253 - INFO - Weather data stored for 2025-10-02 23:00:00+00:00 (hourly)
+2025-09-30 22:30:01,255 - INFO - Weather data stored for 2025-10-03 00:00:00+00:00 (hourly)
+2025-09-30 22:30:01,258 - INFO - Weather data stored for 2025-10-03 01:00:00+00:00 (hourly)
+2025-09-30 22:30:01,260 - INFO - Weather data stored for 2025-10-03 02:00:00+00:00 (hourly)
+2025-09-30 22:30:01,260 - INFO - Stored 48 hourly forecast data points
+2025-09-30 22:30:01,262 - ERROR - Unexpected error: 'rain_1h'
+2025-09-30 22:30:23,765 - INFO - Using default location (Memphis, TN area). Use --lat and --lon to specify location.
+2025-09-30 22:30:23,765 - INFO - Starting full weather data collection cycle (One Call API 3.0)
+2025-09-30 22:30:23,766 - INFO - Making One Call API 3.0 request
+2025-09-30 22:30:23,979 - INFO - Weather tables and indexes created successfully
+2025-09-30 22:30:23,991 - INFO - Weather data stored for 2025-10-01 03:30:22+00:00 (current)
+2025-09-30 22:30:23,994 - INFO - Weather data stored for 2025-10-01 03:00:00+00:00 (hourly)
+2025-09-30 22:30:23,997 - INFO - Weather data stored for 2025-10-01 04:00:00+00:00 (hourly)
+2025-09-30 22:30:23,999 - INFO - Weather data stored for 2025-10-01 05:00:00+00:00 (hourly)
+2025-09-30 22:30:24,002 - INFO - Weather data stored for 2025-10-01 06:00:00+00:00 (hourly)
+2025-09-30 22:30:24,004 - INFO - Weather data stored for 2025-10-01 07:00:00+00:00 (hourly)
+2025-09-30 22:30:24,007 - INFO - Weather data stored for 2025-10-01 08:00:00+00:00 (hourly)
+2025-09-30 22:30:24,009 - INFO - Weather data stored for 2025-10-01 09:00:00+00:00 (hourly)
+2025-09-30 22:30:24,012 - INFO - Weather data stored for 2025-10-01 10:00:00+00:00 (hourly)
+2025-09-30 22:30:24,015 - INFO - Weather data stored for 2025-10-01 11:00:00+00:00 (hourly)
+2025-09-30 22:30:24,017 - INFO - Weather data stored for 2025-10-01 12:00:00+00:00 (hourly)
+2025-09-30 22:30:24,020 - INFO - Weather data stored for 2025-10-01 13:00:00+00:00 (hourly)
+2025-09-30 22:30:24,023 - INFO - Weather data stored for 2025-10-01 14:00:00+00:00 (hourly)
+2025-09-30 22:30:24,025 - INFO - Weather data stored for 2025-10-01 15:00:00+00:00 (hourly)
+2025-09-30 22:30:24,028 - INFO - Weather data stored for 2025-10-01 16:00:00+00:00 (hourly)
+2025-09-30 22:30:24,031 - INFO - Weather data stored for 2025-10-01 17:00:00+00:00 (hourly)
+2025-09-30 22:30:24,033 - INFO - Weather data stored for 2025-10-01 18:00:00+00:00 (hourly)
+2025-09-30 22:30:24,036 - INFO - Weather data stored for 2025-10-01 19:00:00+00:00 (hourly)
+2025-09-30 22:30:24,038 - INFO - Weather data stored for 2025-10-01 20:00:00+00:00 (hourly)
+2025-09-30 22:30:24,041 - INFO - Weather data stored for 2025-10-01 21:00:00+00:00 (hourly)
+2025-09-30 22:30:24,043 - INFO - Weather data stored for 2025-10-01 22:00:00+00:00 (hourly)
+2025-09-30 22:30:24,046 - INFO - Weather data stored for 2025-10-01 23:00:00+00:00 (hourly)
+2025-09-30 22:30:24,048 - INFO - Weather data stored for 2025-10-02 00:00:00+00:00 (hourly)
+2025-09-30 22:30:24,050 - INFO - Weather data stored for 2025-10-02 01:00:00+00:00 (hourly)
+2025-09-30 22:30:24,053 - INFO - Weather data stored for 2025-10-02 02:00:00+00:00 (hourly)
+2025-09-30 22:30:24,056 - INFO - Weather data stored for 2025-10-02 03:00:00+00:00 (hourly)
+2025-09-30 22:30:24,058 - INFO - Weather data stored for 2025-10-02 04:00:00+00:00 (hourly)
+2025-09-30 22:30:24,061 - INFO - Weather data stored for 2025-10-02 05:00:00+00:00 (hourly)
+2025-09-30 22:30:24,063 - INFO - Weather data stored for 2025-10-02 06:00:00+00:00 (hourly)
+2025-09-30 22:30:24,065 - INFO - Weather data stored for 2025-10-02 07:00:00+00:00 (hourly)
+2025-09-30 22:30:24,068 - INFO - Weather data stored for 2025-10-02 08:00:00+00:00 (hourly)
+2025-09-30 22:30:24,070 - INFO - Weather data stored for 2025-10-02 09:00:00+00:00 (hourly)
+2025-09-30 22:30:24,073 - INFO - Weather data stored for 2025-10-02 10:00:00+00:00 (hourly)
+2025-09-30 22:30:24,075 - INFO - Weather data stored for 2025-10-02 11:00:00+00:00 (hourly)
+2025-09-30 22:30:24,078 - INFO - Weather data stored for 2025-10-02 12:00:00+00:00 (hourly)
+2025-09-30 22:30:24,080 - INFO - Weather data stored for 2025-10-02 13:00:00+00:00 (hourly)
+2025-09-30 22:30:24,083 - INFO - Weather data stored for 2025-10-02 14:00:00+00:00 (hourly)
+2025-09-30 22:30:24,086 - INFO - Weather data stored for 2025-10-02 15:00:00+00:00 (hourly)
+2025-09-30 22:30:24,088 - INFO - Weather data stored for 2025-10-02 16:00:00+00:00 (hourly)
+2025-09-30 22:30:24,091 - INFO - Weather data stored for 2025-10-02 17:00:00+00:00 (hourly)
+2025-09-30 22:30:24,093 - INFO - Weather data stored for 2025-10-02 18:00:00+00:00 (hourly)
+2025-09-30 22:30:24,096 - INFO - Weather data stored for 2025-10-02 19:00:00+00:00 (hourly)
+2025-09-30 22:30:24,098 - INFO - Weather data stored for 2025-10-02 20:00:00+00:00 (hourly)
+2025-09-30 22:30:24,100 - INFO - Weather data stored for 2025-10-02 21:00:00+00:00 (hourly)
+2025-09-30 22:30:24,103 - INFO - Weather data stored for 2025-10-02 22:00:00+00:00 (hourly)
+2025-09-30 22:30:24,105 - INFO - Weather data stored for 2025-10-02 23:00:00+00:00 (hourly)
+2025-09-30 22:30:24,108 - INFO - Weather data stored for 2025-10-03 00:00:00+00:00 (hourly)
+2025-09-30 22:30:24,110 - INFO - Weather data stored for 2025-10-03 01:00:00+00:00 (hourly)
+2025-09-30 22:30:24,113 - INFO - Weather data stored for 2025-10-03 02:00:00+00:00 (hourly)
+2025-09-30 22:30:24,113 - INFO - Stored 48 hourly forecast data points
+2025-09-30 22:30:24,116 - INFO - Weather data stored for 2025-09-30 17:00:00+00:00 (daily)
+2025-09-30 22:30:24,119 - INFO - Weather data stored for 2025-10-01 17:00:00+00:00 (daily)
+2025-09-30 22:30:24,121 - INFO - Weather data stored for 2025-10-02 17:00:00+00:00 (daily)
+2025-09-30 22:30:24,124 - INFO - Weather data stored for 2025-10-03 17:00:00+00:00 (daily)
+2025-09-30 22:30:24,126 - INFO - Weather data stored for 2025-10-04 17:00:00+00:00 (daily)
+2025-09-30 22:30:24,129 - INFO - Weather data stored for 2025-10-05 17:00:00+00:00 (daily)
+2025-09-30 22:30:24,131 - INFO - Weather data stored for 2025-10-06 17:00:00+00:00 (daily)
+2025-09-30 22:30:24,133 - INFO - Weather data stored for 2025-10-07 17:00:00+00:00 (daily)
+2025-09-30 22:30:24,134 - INFO - Stored 8 daily forecast data points
+2025-09-30 22:30:24,134 - INFO - Weather data collection completed successfully
+2025-09-30 22:30:24,134 - INFO - Data stored in PostgreSQL database for correlation with radiation measurements
+2025-09-30 22:31:03,572 - INFO - Using default location (Memphis, TN area). Use --lat and --lon to specify location.
+2025-09-30 22:31:03,572 - INFO - Starting full weather data collection cycle (One Call API 3.0)
+2025-09-30 22:31:03,572 - INFO - Making One Call API 3.0 request
+2025-09-30 22:31:03,766 - INFO - Weather tables and indexes created successfully
+2025-09-30 22:31:03,777 - INFO - Weather data stored for 2025-10-01 03:31:02+00:00 (current)
+2025-09-30 22:31:03,777 - INFO - Weather data collection completed successfully
+2025-09-30 22:31:03,777 - INFO - Data stored in PostgreSQL database for correlation with radiation measurements
+2025-09-30 22:37:20,372 - INFO - Using default location (Memphis, TN area). Use --lat and --lon to specify location.
+2025-09-30 22:37:20,374 - INFO - Collecting historical weather data for 2025-09-20
+2025-09-30 22:37:20,374 - INFO - Making historical weather API request for 2025-09-20 00:00:00+00:00
+2025-09-30 22:37:21,360 - INFO - Weather tables and indexes created successfully
+2025-09-30 22:37:21,365 - ERROR - Unexpected error: 'wind_gust'
+2025-09-30 22:39:17,281 - INFO - Using default location (Memphis, TN area). Use --lat and --lon to specify location.
+2025-09-30 22:39:17,282 - INFO - Collecting historical weather data for 2025-09-20
+2025-09-30 22:39:17,282 - INFO - Making historical weather API request for 2025-09-20 00:00:00+00:00
+2025-09-30 22:39:18,023 - INFO - Weather tables and indexes created successfully
+2025-09-30 22:39:18,031 - INFO - Weather data stored for 2025-09-20 00:00:00+00:00 (historical)
+2025-09-30 22:39:18,031 - INFO - Stored historical weather data for 2025-09-20 00:00:00+00:00
+2025-09-30 22:39:18,032 - INFO - Historical weather data collection completed successfully
+2025-09-30 22:39:26,751 - INFO - Using default location (Memphis, TN area). Use --lat and --lon to specify location.
+2025-09-30 22:39:26,751 - INFO - Starting full weather data collection cycle (One Call API 3.0)
+2025-09-30 22:39:26,751 - INFO - Making One Call API 3.0 request
+2025-09-30 22:39:26,947 - INFO - Weather tables and indexes created successfully
+2025-09-30 22:39:26,955 - INFO - Weather data stored for 2025-10-01 03:39:25+00:00 (current)
+2025-09-30 22:39:26,955 - INFO - Weather data collection completed successfully
+2025-09-30 22:39:26,955 - INFO - Data stored in PostgreSQL database for correlation with radiation measurements
+2025-09-30 22:39:52,326 - INFO - Using default location (Memphis, TN area). Use --lat and --lon to specify location.
+2025-09-30 22:39:52,326 - INFO - Starting full weather data collection cycle (One Call API 3.0)
+2025-09-30 22:39:52,326 - INFO - Making One Call API 3.0 request
+2025-09-30 22:39:52,538 - INFO - Weather tables and indexes created successfully
+2025-09-30 22:39:52,545 - INFO - Weather data stored for 2025-10-01 03:39:51+00:00 (current)
+2025-09-30 22:39:52,549 - INFO - Weather data stored for 2025-10-01 03:00:00+00:00 (hourly)
+2025-09-30 22:39:52,551 - INFO - Weather data stored for 2025-10-01 04:00:00+00:00 (hourly)
+2025-09-30 22:39:52,554 - INFO - Weather data stored for 2025-10-01 05:00:00+00:00 (hourly)
+2025-09-30 22:39:52,557 - INFO - Weather data stored for 2025-10-01 06:00:00+00:00 (hourly)
+2025-09-30 22:39:52,560 - INFO - Weather data stored for 2025-10-01 07:00:00+00:00 (hourly)
+2025-09-30 22:39:52,563 - INFO - Weather data stored for 2025-10-01 08:00:00+00:00 (hourly)
+2025-09-30 22:39:52,565 - INFO - Weather data stored for 2025-10-01 09:00:00+00:00 (hourly)
+2025-09-30 22:39:52,568 - INFO - Weather data stored for 2025-10-01 10:00:00+00:00 (hourly)
+2025-09-30 22:39:52,570 - INFO - Weather data stored for 2025-10-01 11:00:00+00:00 (hourly)
+2025-09-30 22:39:52,573 - INFO - Weather data stored for 2025-10-01 12:00:00+00:00 (hourly)
+2025-09-30 22:39:52,576 - INFO - Weather data stored for 2025-10-01 13:00:00+00:00 (hourly)
+2025-09-30 22:39:52,579 - INFO - Weather data stored for 2025-10-01 14:00:00+00:00 (hourly)
+2025-09-30 22:39:52,582 - INFO - Weather data stored for 2025-10-01 15:00:00+00:00 (hourly)
+2025-09-30 22:39:52,585 - INFO - Weather data stored for 2025-10-01 16:00:00+00:00 (hourly)
+2025-09-30 22:39:52,587 - INFO - Weather data stored for 2025-10-01 17:00:00+00:00 (hourly)
+2025-09-30 22:39:52,590 - INFO - Weather data stored for 2025-10-01 18:00:00+00:00 (hourly)
+2025-09-30 22:39:52,592 - INFO - Weather data stored for 2025-10-01 19:00:00+00:00 (hourly)
+2025-09-30 22:39:52,595 - INFO - Weather data stored for 2025-10-01 20:00:00+00:00 (hourly)
+2025-09-30 22:39:52,597 - INFO - Weather data stored for 2025-10-01 21:00:00+00:00 (hourly)
+2025-09-30 22:39:52,600 - INFO - Weather data stored for 2025-10-01 22:00:00+00:00 (hourly)
+2025-09-30 22:39:52,602 - INFO - Weather data stored for 2025-10-01 23:00:00+00:00 (hourly)
+2025-09-30 22:39:52,605 - INFO - Weather data stored for 2025-10-02 00:00:00+00:00 (hourly)
+2025-09-30 22:39:52,608 - INFO - Weather data stored for 2025-10-02 01:00:00+00:00 (hourly)
+2025-09-30 22:39:52,610 - INFO - Weather data stored for 2025-10-02 02:00:00+00:00 (hourly)
+2025-09-30 22:39:52,614 - INFO - Weather data stored for 2025-10-02 03:00:00+00:00 (hourly)
+2025-09-30 22:39:52,616 - INFO - Weather data stored for 2025-10-02 04:00:00+00:00 (hourly)
+2025-09-30 22:39:52,619 - INFO - Weather data stored for 2025-10-02 05:00:00+00:00 (hourly)
+2025-09-30 22:39:52,621 - INFO - Weather data stored for 2025-10-02 06:00:00+00:00 (hourly)
+2025-09-30 22:39:52,624 - INFO - Weather data stored for 2025-10-02 07:00:00+00:00 (hourly)
+2025-09-30 22:39:52,627 - INFO - Weather data stored for 2025-10-02 08:00:00+00:00 (hourly)
+2025-09-30 22:39:52,629 - INFO - Weather data stored for 2025-10-02 09:00:00+00:00 (hourly)
+2025-09-30 22:39:52,632 - INFO - Weather data stored for 2025-10-02 10:00:00+00:00 (hourly)
+2025-09-30 22:39:52,635 - INFO - Weather data stored for 2025-10-02 11:00:00+00:00 (hourly)
+2025-09-30 22:39:52,637 - INFO - Weather data stored for 2025-10-02 12:00:00+00:00 (hourly)
+2025-09-30 22:39:52,640 - INFO - Weather data stored for 2025-10-02 13:00:00+00:00 (hourly)
+2025-09-30 22:39:52,643 - INFO - Weather data stored for 2025-10-02 14:00:00+00:00 (hourly)
+2025-09-30 22:39:52,645 - INFO - Weather data stored for 2025-10-02 15:00:00+00:00 (hourly)
+2025-09-30 22:39:52,648 - INFO - Weather data stored for 2025-10-02 16:00:00+00:00 (hourly)
+2025-09-30 22:39:52,650 - INFO - Weather data stored for 2025-10-02 17:00:00+00:00 (hourly)
+2025-09-30 22:39:52,652 - INFO - Weather data stored for 2025-10-02 18:00:00+00:00 (hourly)
+2025-09-30 22:39:52,655 - INFO - Weather data stored for 2025-10-02 19:00:00+00:00 (hourly)
+2025-09-30 22:39:52,657 - INFO - Weather data stored for 2025-10-02 20:00:00+00:00 (hourly)
+2025-09-30 22:39:52,660 - INFO - Weather data stored for 2025-10-02 21:00:00+00:00 (hourly)
+2025-09-30 22:39:52,663 - INFO - Weather data stored for 2025-10-02 22:00:00+00:00 (hourly)
+2025-09-30 22:39:52,665 - INFO - Weather data stored for 2025-10-02 23:00:00+00:00 (hourly)
+2025-09-30 22:39:52,668 - INFO - Weather data stored for 2025-10-03 00:00:00+00:00 (hourly)
+2025-09-30 22:39:52,670 - INFO - Weather data stored for 2025-10-03 01:00:00+00:00 (hourly)
+2025-09-30 22:39:52,673 - INFO - Weather data stored for 2025-10-03 02:00:00+00:00 (hourly)
+2025-09-30 22:39:52,673 - INFO - Stored 48 hourly forecast data points
+2025-09-30 22:39:52,676 - INFO - Weather data stored for 2025-09-30 17:00:00+00:00 (daily)
+2025-09-30 22:39:52,678 - INFO - Weather data stored for 2025-10-01 17:00:00+00:00 (daily)
+2025-09-30 22:39:52,681 - INFO - Weather data stored for 2025-10-02 17:00:00+00:00 (daily)
+2025-09-30 22:39:52,683 - INFO - Weather data stored for 2025-10-03 17:00:00+00:00 (daily)
+2025-09-30 22:39:52,685 - INFO - Weather data stored for 2025-10-04 17:00:00+00:00 (daily)
+2025-09-30 22:39:52,688 - INFO - Weather data stored for 2025-10-05 17:00:00+00:00 (daily)
+2025-09-30 22:39:52,691 - INFO - Weather data stored for 2025-10-06 17:00:00+00:00 (daily)
+2025-09-30 22:39:52,693 - INFO - Weather data stored for 2025-10-07 17:00:00+00:00 (daily)
+2025-09-30 22:39:52,693 - INFO - Stored 8 daily forecast data points
+2025-09-30 22:39:52,694 - INFO - Weather data collection completed successfully
+2025-09-30 22:39:52,694 - INFO - Data stored in PostgreSQL database for correlation with radiation measurements
+2025-09-30 22:40:04,007 - INFO - Using default location (Memphis, TN area). Use --lat and --lon to specify location.
+2025-09-30 22:40:04,009 - INFO - Collecting historical weather data for 2025-09-15
+2025-09-30 22:40:04,009 - INFO - Making historical weather API request for 2025-09-15 00:00:00+00:00
+2025-09-30 22:40:05,064 - INFO - Weather tables and indexes created successfully
+2025-09-30 22:40:05,072 - INFO - Weather data stored for 2025-09-15 00:00:00+00:00 (historical)
+2025-09-30 22:40:05,072 - INFO - Stored historical weather data for 2025-09-15 00:00:00+00:00
+2025-09-30 22:40:05,073 - INFO - Historical weather data collection completed successfully
+2025-09-30 22:42:27,898 - INFO - Using default location (Memphis, TN area). Use --lat and --lon to specify location.
+2025-09-30 22:42:27,899 - INFO - Collecting historical weather data from 2025-09-01 to 2025-09-14
+2025-09-30 22:42:27,899 - INFO - Collecting data for 2025-09-01 (1/14)
+2025-09-30 22:42:27,899 - INFO - Making historical weather API request for 2025-09-01 00:00:00+00:00
+2025-09-30 22:42:28,569 - INFO - Weather tables and indexes created successfully
+2025-09-30 22:42:28,576 - INFO - Weather data stored for 2025-09-01 00:00:00+00:00 (historical)
+2025-09-30 22:42:28,577 - INFO - Stored historical weather data for 2025-09-01 00:00:00+00:00
+2025-09-30 22:42:29,592 - INFO - Collecting data for 2025-09-02 (2/14)
+2025-09-30 22:42:29,592 - INFO - Rate limiting: waiting 4.31 seconds
+2025-09-30 22:42:33,908 - INFO - Making historical weather API request for 2025-09-02 00:00:00+00:00
+2025-09-30 22:42:34,268 - INFO - Weather tables and indexes created successfully
+2025-09-30 22:42:34,277 - INFO - Weather data stored for 2025-09-02 00:00:00+00:00 (historical)
+2025-09-30 22:42:34,277 - INFO - Stored historical weather data for 2025-09-02 00:00:00+00:00
+2025-09-30 22:42:35,292 - INFO - Collecting data for 2025-09-03 (3/14)
+2025-09-30 22:42:35,293 - INFO - Rate limiting: waiting 4.62 seconds
+2025-09-30 22:42:39,924 - INFO - Making historical weather API request for 2025-09-03 00:00:00+00:00
+2025-09-30 22:42:40,327 - INFO - Weather tables and indexes created successfully
+2025-09-30 22:42:40,334 - INFO - Weather data stored for 2025-09-03 00:00:00+00:00 (historical)
+2025-09-30 22:42:40,334 - INFO - Stored historical weather data for 2025-09-03 00:00:00+00:00
+2025-09-30 22:42:41,340 - INFO - Collecting data for 2025-09-04 (4/14)
+2025-09-30 22:42:41,340 - INFO - Rate limiting: waiting 4.58 seconds
+2025-09-30 22:42:45,926 - INFO - Making historical weather API request for 2025-09-04 00:00:00+00:00
+2025-09-30 22:42:46,548 - INFO - Weather tables and indexes created successfully
+2025-09-30 22:42:46,556 - INFO - Weather data stored for 2025-09-04 00:00:00+00:00 (historical)
+2025-09-30 22:42:46,556 - INFO - Stored historical weather data for 2025-09-04 00:00:00+00:00
+2025-09-30 22:42:47,562 - INFO - Collecting data for 2025-09-05 (5/14)
+2025-09-30 22:42:47,562 - INFO - Rate limiting: waiting 4.36 seconds
+2025-09-30 22:42:51,931 - INFO - Making historical weather API request for 2025-09-05 00:00:00+00:00
+2025-09-30 22:42:52,581 - INFO - Weather tables and indexes created successfully
+2025-09-30 22:42:52,589 - INFO - Weather data stored for 2025-09-05 00:00:00+00:00 (historical)
+2025-09-30 22:42:52,589 - INFO - Stored historical weather data for 2025-09-05 00:00:00+00:00
+2025-09-30 22:42:53,598 - INFO - Collecting data for 2025-09-06 (6/14)
+2025-09-30 22:42:53,598 - INFO - Rate limiting: waiting 4.33 seconds
+2025-09-30 22:42:57,937 - INFO - Making historical weather API request for 2025-09-06 00:00:00+00:00
+2025-09-30 22:42:58,497 - INFO - Weather tables and indexes created successfully
+2025-09-30 22:42:58,504 - INFO - Weather data stored for 2025-09-06 00:00:00+00:00 (historical)
+2025-09-30 22:42:58,504 - INFO - Stored historical weather data for 2025-09-06 00:00:00+00:00
+2025-09-30 22:42:59,512 - INFO - Collecting data for 2025-09-07 (7/14)
+2025-09-30 22:42:59,512 - INFO - Rate limiting: waiting 4.43 seconds
+2025-09-30 22:43:03,939 - INFO - Making historical weather API request for 2025-09-07 00:00:00+00:00
+2025-09-30 22:43:04,236 - INFO - Weather tables and indexes created successfully
+2025-09-30 22:43:04,244 - INFO - Weather data stored for 2025-09-07 00:00:00+00:00 (historical)
+2025-09-30 22:43:04,244 - INFO - Stored historical weather data for 2025-09-07 00:00:00+00:00
+2025-09-30 22:43:05,251 - INFO - Collecting data for 2025-09-08 (8/14)
+2025-09-30 22:43:05,251 - INFO - Rate limiting: waiting 4.69 seconds
+2025-09-30 22:43:09,947 - INFO - Making historical weather API request for 2025-09-08 00:00:00+00:00
+2025-09-30 22:43:10,204 - INFO - Weather tables and indexes created successfully
+2025-09-30 22:43:10,212 - INFO - Weather data stored for 2025-09-08 00:00:00+00:00 (historical)
+2025-09-30 22:43:10,212 - INFO - Stored historical weather data for 2025-09-08 00:00:00+00:00
+2025-09-30 22:43:11,223 - INFO - Collecting data for 2025-09-09 (9/14)
+2025-09-30 22:43:11,223 - INFO - Rate limiting: waiting 4.72 seconds
+2025-09-30 22:43:15,955 - INFO - Making historical weather API request for 2025-09-09 00:00:00+00:00
+2025-09-30 22:43:16,265 - INFO - Weather tables and indexes created successfully
+2025-09-30 22:43:16,275 - INFO - Weather data stored for 2025-09-09 00:00:00+00:00 (historical)
+2025-09-30 22:43:16,276 - INFO - Stored historical weather data for 2025-09-09 00:00:00+00:00
+2025-09-30 22:43:17,290 - INFO - Collecting data for 2025-09-10 (10/14)
+2025-09-30 22:43:17,290 - INFO - Rate limiting: waiting 4.66 seconds
+2025-09-30 22:43:21,964 - INFO - Making historical weather API request for 2025-09-10 00:00:00+00:00
+2025-09-30 22:43:22,211 - INFO - Weather tables and indexes created successfully
+2025-09-30 22:43:22,218 - INFO - Weather data stored for 2025-09-10 00:00:00+00:00 (historical)
+2025-09-30 22:43:22,219 - INFO - Stored historical weather data for 2025-09-10 00:00:00+00:00
+2025-09-30 22:43:23,226 - INFO - Collecting data for 2025-09-11 (11/14)
+2025-09-30 22:43:23,226 - INFO - Rate limiting: waiting 4.74 seconds
+2025-09-30 22:43:27,979 - INFO - Making historical weather API request for 2025-09-11 00:00:00+00:00
+2025-09-30 22:43:28,755 - INFO - Weather tables and indexes created successfully
+2025-09-30 22:43:28,763 - INFO - Weather data stored for 2025-09-11 00:00:00+00:00 (historical)
+2025-09-30 22:43:28,763 - INFO - Stored historical weather data for 2025-09-11 00:00:00+00:00
+2025-09-30 22:43:29,770 - INFO - Collecting data for 2025-09-12 (12/14)
+2025-09-30 22:43:29,770 - INFO - Rate limiting: waiting 4.21 seconds
+2025-09-30 22:43:33,983 - INFO - Making historical weather API request for 2025-09-12 00:00:00+00:00
+2025-09-30 22:43:34,277 - INFO - Weather tables and indexes created successfully
+2025-09-30 22:43:34,286 - INFO - Weather data stored for 2025-09-12 00:00:00+00:00 (historical)
+2025-09-30 22:43:34,286 - INFO - Stored historical weather data for 2025-09-12 00:00:00+00:00
+2025-09-30 22:43:35,294 - INFO - Collecting data for 2025-09-13 (13/14)
+2025-09-30 22:43:35,294 - INFO - Rate limiting: waiting 4.69 seconds
+2025-09-30 22:43:39,990 - INFO - Making historical weather API request for 2025-09-13 00:00:00+00:00
+2025-09-30 22:43:40,303 - INFO - Weather tables and indexes created successfully
+2025-09-30 22:43:40,310 - INFO - Weather data stored for 2025-09-13 00:00:00+00:00 (historical)
+2025-09-30 22:43:40,310 - INFO - Stored historical weather data for 2025-09-13 00:00:00+00:00
+2025-09-30 22:43:41,318 - INFO - Collecting data for 2025-09-14 (14/14)
+2025-09-30 22:43:41,318 - INFO - Rate limiting: waiting 4.67 seconds
+2025-09-30 22:43:45,990 - INFO - Making historical weather API request for 2025-09-14 00:00:00+00:00
+2025-09-30 22:43:46,315 - INFO - Weather tables and indexes created successfully
+2025-09-30 22:43:46,323 - INFO - Weather data stored for 2025-09-14 00:00:00+00:00 (historical)
+2025-09-30 22:43:46,323 - INFO - Stored historical weather data for 2025-09-14 00:00:00+00:00
+2025-09-30 22:43:46,324 - INFO - Historical weather data collection completed: 14/14 days successful
+2025-09-30 22:43:54,127 - INFO - Using default location (Memphis, TN area). Use --lat and --lon to specify location.
+2025-09-30 22:43:54,128 - INFO - Collecting historical weather data from 2025-09-16 to 2025-09-29
+2025-09-30 22:43:54,128 - INFO - Collecting data for 2025-09-16 (1/14)
+2025-09-30 22:43:54,128 - INFO - Making historical weather API request for 2025-09-16 00:00:00+00:00
+2025-09-30 22:43:54,395 - INFO - Weather tables and indexes created successfully
+2025-09-30 22:43:54,402 - INFO - Weather data stored for 2025-09-16 00:00:00+00:00 (historical)
+2025-09-30 22:43:54,403 - INFO - Stored historical weather data for 2025-09-16 00:00:00+00:00
+2025-09-30 22:43:55,418 - INFO - Collecting data for 2025-09-17 (2/14)
+2025-09-30 22:43:55,418 - INFO - Rate limiting: waiting 4.71 seconds
+2025-09-30 22:44:00,141 - INFO - Making historical weather API request for 2025-09-17 00:00:00+00:00
+2025-09-30 22:44:00,722 - INFO - Weather tables and indexes created successfully
+2025-09-30 22:44:00,730 - INFO - Weather data stored for 2025-09-17 00:00:00+00:00 (historical)
+2025-09-30 22:44:00,730 - INFO - Stored historical weather data for 2025-09-17 00:00:00+00:00
+2025-09-30 22:44:01,746 - INFO - Collecting data for 2025-09-18 (3/14)
+2025-09-30 22:44:01,748 - INFO - Rate limiting: waiting 4.39 seconds
+2025-09-30 22:44:06,154 - INFO - Making historical weather API request for 2025-09-18 00:00:00+00:00
+2025-09-30 22:44:07,122 - INFO - Weather tables and indexes created successfully
+2025-09-30 22:44:07,130 - INFO - Weather data stored for 2025-09-18 00:00:00+00:00 (historical)
+2025-09-30 22:44:07,130 - INFO - Stored historical weather data for 2025-09-18 00:00:00+00:00
+2025-09-30 22:44:08,135 - INFO - Collecting data for 2025-09-19 (4/14)
+2025-09-30 22:44:08,135 - INFO - Rate limiting: waiting 4.02 seconds
+2025-09-30 22:44:12,169 - INFO - Making historical weather API request for 2025-09-19 00:00:00+00:00
+2025-09-30 22:44:12,450 - INFO - Weather tables and indexes created successfully
+2025-09-30 22:44:12,458 - INFO - Weather data stored for 2025-09-19 00:00:00+00:00 (historical)
+2025-09-30 22:44:12,458 - INFO - Stored historical weather data for 2025-09-19 00:00:00+00:00
+2025-09-30 22:44:13,473 - INFO - Collecting data for 2025-09-20 (5/14)
+2025-09-30 22:44:13,473 - INFO - Rate limiting: waiting 4.70 seconds
+2025-09-30 22:44:18,185 - INFO - Making historical weather API request for 2025-09-20 00:00:00+00:00
+2025-09-30 22:44:18,466 - INFO - Weather tables and indexes created successfully
+2025-09-30 22:44:18,473 - INFO - Weather data stored for 2025-09-20 00:00:00+00:00 (historical)
+2025-09-30 22:44:18,474 - INFO - Stored historical weather data for 2025-09-20 00:00:00+00:00
+2025-09-30 22:44:19,490 - INFO - Collecting data for 2025-09-21 (6/14)
+2025-09-30 22:44:19,490 - INFO - Rate limiting: waiting 4.70 seconds
+2025-09-30 22:44:24,201 - INFO - Making historical weather API request for 2025-09-21 00:00:00+00:00
+2025-09-30 22:44:24,529 - INFO - Weather tables and indexes created successfully
+2025-09-30 22:44:24,536 - INFO - Weather data stored for 2025-09-21 00:00:00+00:00 (historical)
+2025-09-30 22:44:24,536 - INFO - Stored historical weather data for 2025-09-21 00:00:00+00:00
+2025-09-30 22:44:25,542 - INFO - Collecting data for 2025-09-22 (7/14)
+2025-09-30 22:44:25,542 - INFO - Rate limiting: waiting 4.66 seconds
+2025-09-30 22:44:30,216 - INFO - Making historical weather API request for 2025-09-22 00:00:00+00:00
+2025-09-30 22:44:30,645 - INFO - Weather tables and indexes created successfully
+2025-09-30 22:44:30,653 - INFO - Weather data stored for 2025-09-22 00:00:00+00:00 (historical)
+2025-09-30 22:44:30,654 - INFO - Stored historical weather data for 2025-09-22 00:00:00+00:00
+2025-09-30 22:44:31,666 - INFO - Collecting data for 2025-09-23 (8/14)
+2025-09-30 22:44:31,666 - INFO - Rate limiting: waiting 4.55 seconds
+2025-09-30 22:44:36,225 - INFO - Making historical weather API request for 2025-09-23 00:00:00+00:00
+2025-09-30 22:44:36,539 - INFO - Weather tables and indexes created successfully
+2025-09-30 22:44:36,547 - INFO - Weather data stored for 2025-09-23 00:00:00+00:00 (historical)
+2025-09-30 22:44:36,547 - INFO - Stored historical weather data for 2025-09-23 00:00:00+00:00
+2025-09-30 22:44:37,554 - INFO - Collecting data for 2025-09-24 (9/14)
+2025-09-30 22:44:37,554 - INFO - Rate limiting: waiting 4.67 seconds
+2025-09-30 22:44:42,233 - INFO - Making historical weather API request for 2025-09-24 00:00:00+00:00
+2025-09-30 22:44:42,618 - INFO - Weather tables and indexes created successfully
+2025-09-30 22:44:42,627 - INFO - Weather data stored for 2025-09-24 00:00:00+00:00 (historical)
+2025-09-30 22:44:42,627 - INFO - Stored historical weather data for 2025-09-24 00:00:00+00:00
+2025-09-30 22:44:43,640 - INFO - Collecting data for 2025-09-25 (10/14)
+2025-09-30 22:44:43,641 - INFO - Rate limiting: waiting 4.59 seconds
+2025-09-30 22:44:48,241 - INFO - Making historical weather API request for 2025-09-25 00:00:00+00:00
+2025-09-30 22:44:48,547 - INFO - Weather tables and indexes created successfully
+2025-09-30 22:44:48,553 - INFO - Weather data stored for 2025-09-25 00:00:00+00:00 (historical)
+2025-09-30 22:44:48,554 - INFO - Stored historical weather data for 2025-09-25 00:00:00+00:00
+2025-09-30 22:44:49,561 - INFO - Collecting data for 2025-09-26 (11/14)
+2025-09-30 22:44:49,561 - INFO - Rate limiting: waiting 4.68 seconds
+2025-09-30 22:44:54,250 - INFO - Making historical weather API request for 2025-09-26 00:00:00+00:00
+2025-09-30 22:44:54,568 - INFO - Weather tables and indexes created successfully
+2025-09-30 22:44:54,576 - INFO - Weather data stored for 2025-09-26 00:00:00+00:00 (historical)
+2025-09-30 22:44:54,576 - INFO - Stored historical weather data for 2025-09-26 00:00:00+00:00
+2025-09-30 22:44:55,588 - INFO - Collecting data for 2025-09-27 (12/14)
+2025-09-30 22:44:55,588 - INFO - Rate limiting: waiting 4.66 seconds
+2025-09-30 22:45:00,261 - INFO - Making historical weather API request for 2025-09-27 00:00:00+00:00
+2025-09-30 22:45:00,563 - INFO - Weather tables and indexes created successfully
+2025-09-30 22:45:00,570 - INFO - Weather data stored for 2025-09-27 00:00:00+00:00 (historical)
+2025-09-30 22:45:00,570 - INFO - Stored historical weather data for 2025-09-27 00:00:00+00:00
+2025-09-30 22:45:01,587 - INFO - Collecting data for 2025-09-28 (13/14)
+2025-09-30 22:45:01,587 - INFO - Rate limiting: waiting 4.67 seconds
+2025-09-30 22:45:06,275 - INFO - Making historical weather API request for 2025-09-28 00:00:00+00:00
+2025-09-30 22:45:06,590 - INFO - Weather tables and indexes created successfully
+2025-09-30 22:45:06,598 - INFO - Weather data stored for 2025-09-28 00:00:00+00:00 (historical)
+2025-09-30 22:45:06,598 - INFO - Stored historical weather data for 2025-09-28 00:00:00+00:00
+2025-09-30 22:45:07,614 - INFO - Collecting data for 2025-09-29 (14/14)
+2025-09-30 22:45:07,614 - INFO - Rate limiting: waiting 4.66 seconds
+2025-09-30 22:45:12,288 - INFO - Making historical weather API request for 2025-09-29 00:00:00+00:00
+2025-09-30 22:45:12,654 - INFO - Weather tables and indexes created successfully
+2025-09-30 22:45:12,663 - INFO - Weather data stored for 2025-09-29 00:00:00+00:00 (historical)
+2025-09-30 22:45:12,663 - INFO - Stored historical weather data for 2025-09-29 00:00:00+00:00
+2025-09-30 22:45:12,664 - INFO - Historical weather data collection completed: 14/14 days successful

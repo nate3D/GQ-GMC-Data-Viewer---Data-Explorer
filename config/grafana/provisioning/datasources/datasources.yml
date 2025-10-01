@@ -1,0 +1,35 @@
+apiVersion: 1
+
+datasources:
+  - name: PostgreSQL-GMC
+    type: postgres
+    access: proxy
+    url: postgres:5432
+    database: gmc_radiation
+    user: gmc_user
+    secureJsonData:
+      password: gmc_secure_password_2025
+    jsonData:
+      sslmode: disable
+      postgresVersion: 1600
+      timescaledb: false
+    isDefault: true
+    editable: true
+
+  - name: InfluxDB-GMC
+    type: influxdb
+    access: proxy
+    url: http://influxdb:8086
+    jsonData:
+      version: Flux
+      organization: gmc_radiation_monitoring
+      defaultBucket: radiation_data
+    secureJsonData:
+      token: gmc-super-secret-admin-token-2025
+    editable: true
+
+  - name: Prometheus-GMC
+    type: prometheus
+    access: proxy
+    url: http://prometheus:9090
+    editable: true

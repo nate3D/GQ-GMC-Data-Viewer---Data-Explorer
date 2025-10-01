@@ -1,0 +1,34 @@
+# .gitattributes
+# Ensure consistent line endings and file handling for all contributors
+
+# Set default behavior to automatically normalize line endings
+* text=auto
+
+# Force LF for scripts and source code
+*.sh text eol=lf
+*.py text eol=lf
+*.sql text eol=lf
+*.ps1 text eol=lf
+*.bat text eol=crlf
+
+# Treat binary files as binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary
+*.bin binary
+
+# CSV and TSV files (usually text)
+*.csv text eol=lf
+*.tsv text eol=lf
+
+# Markdown and documentation
+*.md text eol=lf
+
+# Exclude database files from normalization
+*.db binary
+*.sqlite binary
+*.bolt binary
+
+# Add more rules as needed

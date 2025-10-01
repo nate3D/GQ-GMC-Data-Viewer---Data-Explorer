@@ -1,0 +1,87 @@
+# GMC-800 Data Analysis Project .gitignore
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# Data directories
+data/
+logs/
+ssl/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Output files
+output/*.csv
+output/*.tsv
+output/*.sql
+
+# Docker
+.docker/
+
+# Backup files
+*.bak
+*.backup
+*.sql.backup
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Configuration files that might contain secrets
+config/grafana/grafana.ini
+config/superset/superset_config.py
+
+# Certificates and keys
+*.pem
+*.key
+*.crt
+ssl/*
+
+# Database dumps
+*.dump
+*.sql
+*.db
+
+# Node modules (if using any Node.js tools)
+node_modules/
+npm-debug.log*
+
+# Large data files
+*.bin
+*.dat
+*.raw

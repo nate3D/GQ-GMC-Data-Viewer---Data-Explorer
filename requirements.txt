@@ -1,0 +1,10 @@
+# Weather Data Collection Requirements
+# for GMC-800 Radiation Analysis Stack
+
+# Core dependencies
+requests>=2.31.0
+psycopg2-binary>=2.9.7
+python-dotenv>=1.0.0
+
+# Optional: Enhanced logging and monitoring
+schedule>=1.2.0

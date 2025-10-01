@@ -1,0 +1,15 @@
+# This is the main git configuration file for this repository
+# Controls line ending normalization and other settings
+
+[core]
+    # Ensures consistent line endings
+    autocrlf = true
+    safecrlf = true
+    eol = native
+
+[filter "lfs"]
+    clean = git-lfs clean -- %f
+    smudge = git-lfs smudge -- %f
+    required = true
+
+# Add additional config as needed
